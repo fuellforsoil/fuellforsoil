@@ -6,6 +6,12 @@
 </p>
 
 
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31dzv44a6gxz3ggdu5c4ka4jgphu&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31dzv44a6gxz3ggdu5c4ka4jgphu&cover_image=true&theme=novatorem&show_offline=false&background_color=383838&interchange=false&profanity=false&hide_remaster=false&bar_color=545454&bar_color_cover=false">
+  </a>
+</p>
+
 i am travis rapid irl, travis rapid is me. i love him he is everything ive ever been he is the hatred in my heart he is my personaliy he is me in every way shape and form ok?
 
 
