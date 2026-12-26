@@ -24,6 +24,6 @@ travis doubles/yumes dni
 
 
 travis x rusty shippers dni
-<img width="2000" height="100" alt="tumblr_8dfc4d6ce14c56a23a20100f7189debf_f91abbb9_400" src="https://github.com/user-attachments/assets/ead76f92-3b18-487a-b88f-c981b3228d3b" />
+<img width="2000" height="200" alt="tumblr_8dfc4d6ce14c56a23a20100f7189debf_f91abbb9_400" src="https://github.com/user-attachments/assets/ead76f92-3b18-487a-b88f-c981b3228d3b" />
 
 
