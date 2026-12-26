@@ -49,3 +49,7 @@ travis x rusty shippers dni
 <img width="200" height="200" alt="watch-your-tone-watch-your-mouth" src="https://github.com/user-attachments/assets/7a3ce1f1-9aef-4cdb-9e33-6d03f08e037e" />
 <img width="200" height="200" alt="chewing-billy-boy" src="https://github.com/user-attachments/assets/f9ee9d40-6218-40e4-973e-500a7462aab7" />
 <img width="200" height="200" alt="clockwork-orange-horror" src="https://github.com/user-attachments/assets/0ddd0b19-4909-4264-b4f2-4b317193e086" />
+
+<p align="center">
+<img width="800" height="391" alt="0646f26f-3ff7-42e5-8073-ebb0ebae834f" src="https://github.com/user-attachments/assets/0cf48048-8bc6-4dc1-a210-386c2a483b61" />
+</p>
