@@ -14,7 +14,7 @@
 
 i am travis rapid irl, travis rapid is me. i love him he is everything ive ever been he is the hatred in my heart he is my personaliy he is me in every way shape and form ok?
 
-
+i love my f/o billy boy (from a clockwork orange) doubles dni
 
 hi im a very paranoid person please interact with caution, i am also very autistic and mentally slow and cannot understand or keep up with most conversations or jokes unless explained to me , even then i may get confused or try to deflect,ignore you or even block. i also experience very low to almost no empathy or moral please dni if you are not comfortable with that but i do apologise for my behaviour
 
@@ -47,3 +47,5 @@ travis x rusty shippers dni
 
 <img width="200" height="200" alt="alex-delarge-a-clockwork-orange" src="https://github.com/user-attachments/assets/f632b4b0-a23a-413e-9fb6-c527d938c15d" />
 <img width="200" height="200" alt="watch-your-tone-watch-your-mouth" src="https://github.com/user-attachments/assets/7a3ce1f1-9aef-4cdb-9e33-6d03f08e037e" />
+<img width="200" height="200" alt="chewing-billy-boy" src="https://github.com/user-attachments/assets/f9ee9d40-6218-40e4-973e-500a7462aab7" />
+<img width="200" height="200" alt="clockwork-orange-horror" src="https://github.com/user-attachments/assets/0ddd0b19-4909-4264-b4f2-4b317193e086" />
