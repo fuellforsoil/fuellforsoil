@@ -16,7 +16,7 @@ i am travis rapid irl, travis rapid is me. i love him he is everything ive ever 
 
 
 
-hi im a very paranoid person please interact with caution, i am also very autistic and mentally slow
+hi im a very paranoid person please interact with caution, i am also very autistic and mentally slow and cannot understand or keep up with most conversations or jokes unless explained to me , even then i may get confused
 
 
 travis doubles/yumes dni
@@ -33,3 +33,6 @@ travis x rusty shippers dni
 <img width="100" height="100" alt="tumblr_847f5e5f52ddafd3ec343b701d203550_9e738c95_100" src="https://github.com/user-attachments/assets/adc69f55-c7a6-4db7-bbe0-d0781958119b" />
 <img width="100" height="100" alt="tumblr_847f5e5f52ddafd3ec343b701d203550_9e738c95_100" src="https://github.com/user-attachments/assets/adc69f55-c7a6-4db7-bbe0-d0781958119b" />
 <img width="100" height="100" alt="tumblr_847f5e5f52ddafd3ec343b701d203550_9e738c95_100" src="https://github.com/user-attachments/assets/adc69f55-c7a6-4db7-bbe0-d0781958119b" />
+<img width="150" height="20" alt="tumblr_67d729b74b8dc46962de4c40ece0e885_cab5f556_250" src="https://github.com/user-attachments/assets/05286927-c8c7-4776-a270-4b7ad87219e0" />
+<img width="150" height="20" alt="tumblr_1a5bf34cdf324fc704f349fd40753e7c_ec2dfef3_400" src="https://github.com/user-attachments/assets/2edfe10d-7378-4f82-8bbd-5e5dfb221d97" />
+<img width="150" height="20" alt="tumblr_e96e323e345fdc07a7004f99f8906dcf_9f31b470_250" src="https://github.com/user-attachments/assets/631d20ce-c92a-462a-adf0-3476109a5043" />
