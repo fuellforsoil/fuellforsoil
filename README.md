@@ -16,7 +16,7 @@ i am travis rapid irl, travis rapid is me. i love him he is everything ive ever 
 
 
 
-hi im a very paranoid person please interact with caution, i am also very autistic and mentally slow and cannot understand or keep up with most conversations or jokes unless explained to me , even then i may get confused
+hi im a very paranoid person please interact with caution, i am also very autistic and mentally slow and cannot understand or keep up with most conversations or jokes unless explained to me , even then i may get confused or try to deflect,ignore you or even block. i also experience very low to almost no empathy or moral please dni if you are not comfortable with that but i do apologise for my behaviour
 
 
 travis doubles/yumes dni
