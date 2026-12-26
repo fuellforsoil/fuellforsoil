@@ -6,4 +6,17 @@
 </p>
 
 
-wip !! sign my ata please
+i am travis rapid irl, travis rapid is me. i love him he is everything ive ever been he is the hatred in my heart he is my personaliy he is me in every way shape and form ok?
+
+
+
+hi im a very paranoid person please interact with caution, i am also very autistic and mentally slow
+
+
+travis doubles/yumes dni
+
+
+
+travis x rusty shippers dni
+
+
