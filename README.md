@@ -38,3 +38,8 @@ travis x rusty shippers dni
 <img width="150" height="20" alt="tumblr_e96e323e345fdc07a7004f99f8906dcf_9f31b470_250" src="https://github.com/user-attachments/assets/631d20ce-c92a-462a-adf0-3476109a5043" />
 <img width="150" height="20" alt="tumblr_7fb3dfb02ad1241361582d1d5db38ff4_d7f7721e_250" src="https://github.com/user-attachments/assets/9bbbfd93-dfa5-4d7f-b793-2758971d5a8c" />
 <img width="150" height="20" alt="blinkiesCafe-UV" src="https://github.com/user-attachments/assets/4fc988f8-c592-4103-9c02-e036d962b871" />
+
+
+<p align="center">
+<img width="480" height="480" alt="14132735_2d870" src="https://github.com/user-attachments/assets/b629a877-88a3-4ddb-884b-66b349526429" />
+</p>
