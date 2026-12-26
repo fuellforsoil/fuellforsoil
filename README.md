@@ -43,3 +43,7 @@ travis x rusty shippers dni
 <p align="center">
 <img width="480" height="480" alt="14132735_2d870" src="https://github.com/user-attachments/assets/b629a877-88a3-4ddb-884b-66b349526429" />
 </p>
+ i really really like a clockwork orange its so amazing and cool and a really really great artistic piece about clinical punishment and how it affects free will and morality, it is one of my biggest interests i even got the book for christmas !!!!!!
+
+<img width="498" height="498" alt="alex-delarge-a-clockwork-orange" src="https://github.com/user-attachments/assets/f632b4b0-a23a-413e-9fb6-c527d938c15d" />
+<img width="640" height="640" alt="watch-your-tone-watch-your-mouth" src="https://github.com/user-attachments/assets/7a3ce1f1-9aef-4cdb-9e33-6d03f08e037e" />
