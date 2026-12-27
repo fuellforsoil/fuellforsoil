@@ -64,7 +64,7 @@ travis x camryn shippers iwc
 <p align="center">
 <img width="800" height="391" alt="0646f26f-3ff7-42e5-8073-ebb0ebae834f" src="https://github.com/user-attachments/assets/0cf48048-8bc6-4dc1-a210-386c2a483b61" />
 </p>
- gunfight canon !!!!! i love my boyfriend so much he needs more screentime in the movie 
+ gunfight canon !!!!! i love my boyfriend so much he needs more screentime in the movie billy boy is so amazing and cool and hot and i wish he got more screen time because 3-4 minutes is nowhere near enough to capture his full beauty and essence, hes so so so perfect, he only appears twice out of the 21 chapters in the book aswell which is devastating for such a cool well thought out character, we need more billy boy content
 
 <p align="center">
 😊🌈/ 🐾🍼/🎱🎀/🌈🍖
