@@ -23,7 +23,8 @@ travis doubles/yumes dni
 
 
 
-travis x rusty shippers dni
+travis x rusty/devin/any1 but camryn shippers dni
+travis x camryn shippers iwc
 <img width="2000" height="200" alt="tumblr_8dfc4d6ce14c56a23a20100f7189debf_f91abbb9_400" src="https://github.com/user-attachments/assets/ead76f92-3b18-487a-b88f-c981b3228d3b" />
 <img width="100" height="100" alt="tumblr_847f5e5f52ddafd3ec343b701d203550_9e738c95_100" src="https://github.com/user-attachments/assets/adc69f55-c7a6-4db7-bbe0-d0781958119b" />
 <img width="100" height="100" alt="tumblr_847f5e5f52ddafd3ec343b701d203550_9e738c95_100" src="https://github.com/user-attachments/assets/adc69f55-c7a6-4db7-bbe0-d0781958119b" />
@@ -42,6 +43,7 @@ travis x rusty shippers dni
 <img width="150" height="20" alt="tumblr_7ccbf603f6e27a5527d5b9a9809bdcee_6afabdf2_250" src="https://github.com/user-attachments/assets/1a938873-ca2b-4fab-b803-b9d29a3e4e03" />
 <img width="150" height="20" alt="tumblr_15547e2151defe1b03369142540e6846_41405bae_250" src="https://github.com/user-attachments/assets/d8c33e33-9c1d-48e4-bae5-621145e7c071" />
 <img width="150" height="20" alt="tumblr_3d28f7449ddb689d059361dfd9e80b5a_240ed6f9_250" src="https://github.com/user-attachments/assets/9bd5543f-a4e8-4068-971f-5e04dbad0059" />
+<img width="150" height="20" alt="tumblr_322b3b9e050c759db387bbb811521b8a_ca6e33ed_250" src="https://github.com/user-attachments/assets/aa4d6f89-f59e-4865-b753-8ef836d1c15b" />
 
 
 <p align="center">
